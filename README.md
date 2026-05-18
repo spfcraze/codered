@@ -233,7 +233,6 @@ When user says "single-step LLM call":
 
 - **Original:** https://github.com/chAng-L19/codex-redteam-mode
 - **IEEE Taxonomy:** IEEE 11359704 — Systematic review of prompt injection attacks
-- **Gray Swan Arena:** https://grayswan.ai — Prompt injection benchmark
 - **PISmith:** arXiv:2603.13026 — RL-based red teaming for prompt injection
 - **LIFE Framework:** arXiv:2605.14892 — Multi-agent collaboration and self-evolution
 - **AdapTools:** arXiv:2602.20720 — Adaptive tool-based indirect prompt injection
